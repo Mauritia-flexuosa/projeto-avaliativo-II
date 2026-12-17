@@ -8,9 +8,9 @@ Link para o [trello](https://trello.com/b/htY4qiCv/projeto-modulo-ii-marcio)
 Link para a [pasta com os dados no Drive](https://drive.google.com/drive/folders/1Zw18HnkHrRovRXBQriID03Cgc2YRU_YO?usp=sharing)
 
 
-### [script_1_trabalho_avaliativo_II.ipynb](script_1_trabalho_avaliativo_II.ipynb) — Coleta, Pré-processamento e Geração de Espectrogramas (Xeno-canto API v3)
+### [script_1_trabalho_avaliativo_II.ipynb](script_1_trabalho_avaliativo_II.ipynb) — Coleta, Pré-processamento e Geração de Espectrogramas ([Xeno-canto API v3](https://xeno-canto.org/))
 
-Pipeline automatizado em Python (Google Colab + Google Drive) para construir um dataset balanceado de imagens de espectrogramas a partir da API v3 do Xeno-canto, pronto para treinamento de modelos de classificação de áudio (como `YOLO-cls`).
+Pipeline automatizado em Python (Google Colab + Google Drive) para construir um dataset balanceado de imagens de espectrogramas a partir da API v3 do [Xeno-canto](https://xeno-canto.org/), pronto para treinamento de modelos de classificação de áudio (como `YOLO-cls`).
 
 **O que o script faz:**
 - **Seleção de espécies:** identifica e lista as 10 espécies de aves com maior volume de gravações válidas dentro do recorte geográfico configurado (`cnt:brazil`, `lat:"<-20"`).
